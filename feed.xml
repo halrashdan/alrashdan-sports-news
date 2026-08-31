@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>ALRashdan Sports NEWS</title>
+    <link>https://halrashdan.github.io/alrashdan-sports-news</link>
+    <description>بودكاست عربي يومي يغطي الدوري الإنجليزي الممتاز والدوري الإسباني والدوري الإيطالي ودوري أدنوك للمحترفين في الإمارات.</description>
+    <language>ar</language>
+    <itunes:author>ALRashdan News</itunes:author>
+    <itunes:summary>بودكاست عربي يومي يغطي الدوري الإنجليزي الممتاز والدوري الإسباني والدوري الإيطالي ودوري أدنوك للمحترفين في الإمارات.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://halrashdan.github.io/alrashdan-sports-news/artwork/podcast-cover.jpg" />
+    <itunes:category text="Sports" />
+    <itunes:owner>
+      <itunes:name>ALRashdan News</itunes:name>
+      <itunes:email>halrashdan@users.noreply.github.com</itunes:email>
+    </itunes:owner>
+    <atom:link href="https://halrashdan.github.io/alrashdan-sports-news/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>موجز الأخبار الذكي - 2026-08-31</title>
+      <description>أهم أخبار اليوم: Premier League talking points: Chelsea dazzle in attack as Spurs &amp; Liverpool struggle - Flashscore.com، Tottenham Chiefs 'Shocked' as Premier League Star Rejects Spurs Transfer - GiveMeSport، Premier League: Bruno Fernandes Treble Inspires Manchester United Rout, Chelsea Beat Brighton In Thriller - NDTV Sports</description>
+      <guid isPermaLink="false">efabb70a-65f5-5637-9057-cdddc8d80b7e</guid>
+      <pubDate>Mon, 31 Aug 2026 02:00:52 +0000</pubDate>
+      <enclosure url="https://halrashdan.github.io/alrashdan-sports-news/episodes/2026-08-31.mp3" length="4092960" type="audio/mpeg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>موجز الأخبار الذكي - 2026-08-30</title>
+      <description>أهم أخبار اليوم: Newcastle beat Tottenham 2-1 in the English Premier League (video) - صوت الإمارات، $400M spent, zero points: Tottenham loses again in Premier League as Liverpool rescues another draw - AP News، Chelsea vs. Brighton &amp; Hove Albion, Premier League: Preview, team news, how to watch - We Ain't Got No History</description>
+      <guid isPermaLink="false">1212536e-52a9-55d2-bc6a-0d0f7e412f43</guid>
+      <pubDate>Sun, 30 Aug 2026 06:05:25 +0000</pubDate>
+      <enclosure url="https://halrashdan.github.io/alrashdan-sports-news/episodes/2026-08-30.mp3" length="4017168" type="audio/mpeg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>موجز الأخبار الذكي - 2026-08-29</title>
+      <description>أهم أخبار اليوم: Liverpool 2-2 Nottingham Forest: Premier League – as it happened - The Guardian، Tottenham vs Newcastle live: Score and latest updates from Premier League - The Telegraph، Ex-Premier League Ref Casts Verdict on Potential Liam Delap Foul Throw-In vs Liverpool - GiveMeSport</description>
+      <guid isPermaLink="false">f3e0c151-a738-59b1-ae32-274890fda9db</guid>
+      <pubDate>Sat, 29 Aug 2026 17:59:49 +0000</pubDate>
+      <enclosure url="https://halrashdan.github.io/alrashdan-sports-news/episodes/2026-08-29.mp3" length="5044464" type="audio/mpeg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
